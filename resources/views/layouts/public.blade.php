@@ -15,6 +15,9 @@
     <!-- FontAwesome (Iconos) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
+    <!-- Favicon de EXPODEV 2026 -->
+<link rel="icon" type="image/png" href="https://res.cloudinary.com/ibp4mgm8/image/upload/v1796096190/logo_evento.png">
+
      <!-- ... tus scripts existentes ... -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
@@ -462,7 +465,7 @@
             <a class="navbar-brand text-white fw-bold d-flex align-items-center" href="{{ route('home') }}">
                 <!-- Contenedor del logo. Le quitamos el borde y fondo para que se vea limpio tu PNG -->
                 <span class="me-2 d-flex align-items-center justify-content-center" style="width: 45px; height: 45px;">
-                    <img src="https://github.com/Gabriel-Alva/images-expodev/blob/main/logo_fest.png?raw=true" alt="Logo EXPO DEV"
+                    <img src="https://res.cloudinary.com/ibp4mgm8/image/upload/v1796096190/logo_evento.png" alt="Logo EXPO DEV"
                         style="width: 100%; height: 100%; object-fit: contain;">
                 </span>
                 <span>
@@ -479,8 +482,8 @@
                 <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
                     <li class="nav-item"><a class="nav-link" href="{{ route('home') }}">Inicio</a></li>
                     <li class="nav-item"><a class="nav-link" href="{{ route('schedule') }}">Cronograma</a></li>
-                    <!-- <li class="nav-item"><a class="nav-link" href="{{ route('gallery') }}">Galería</a></li>
-                    <li class="nav-item"><a class="nav-link" href="{{ route('certificates.search') }}">Certificados</a>
+                    <li class="nav-item"><a class="nav-link" href="{{ route('gallery') }}">Galería</a></li>
+                    <!-- <li class="nav-item"><a class="nav-link" href="{{ route('certificates.search') }}">Certificados</a>
                     </li>
                     <li class="nav-item ms-lg-4 mt-3 mt-lg-0">
                         <a class="btn btn-custom" href="{{ route('registration.create') }}">Inscríbete</a>

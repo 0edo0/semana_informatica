@@ -16,6 +16,9 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     {{-- FontAwesome 6 --}}
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+    <!-- Favicon de EXPODEV 2026 -->
+<link rel="icon" type="image/png" href="https://res.cloudinary.com/ibp4mgm8/image/upload/v1796096190/logo_evento.png">
     {{-- Google Fonts: Outfit (títulos) + Inter (texto) --}}
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -373,7 +376,7 @@
     <aside class="admin-sidebar" id="adminSidebar">
 
         <a class="sidebar-brand" href="{{ route('admin.dashboard') }}">
-            <img src="https://github.com/Gabriel-Alva/images-expodev/blob/main/logo_fest.png?raw=true" alt="Logo EXPO DEV 2026" class="brand-logo">
+            <img src="https://res.cloudinary.com/ibp4mgm8/image/upload/v1796096190/logo_evento.png" alt="Logo EXPO DEV 2026" class="brand-logo">
             <span class="brand-text">
                 <span class="brand-name">EXPO <span>DEV</span></span>
                 <span class="brand-sub">Panel Admin</span>
@@ -409,20 +412,20 @@
                 <i class="fa-solid fa-microphone-lines"></i><span>Ponentes</span>
             </a>
 
-            <a href="{{ route('admin.certificates.index') }}"
+            <!--<a href="{{ route('admin.certificates.index') }}"
                class="nav-item-admin {{ request()->routeIs('admin.certificates.*') ? 'active' : '' }}">
                 <i class="fa-solid fa-award"></i><span>Certificados</span>
-            </a>
+            </a>-->
 
             <a href="{{ route('admin.gallery.index') }}"
                class="nav-item-admin {{ request()->routeIs('admin.gallery.*') ? 'active' : '' }}">
                 <i class="fa-solid fa-images"></i><span>Galería</span>
             </a>
 
-            <a href="{{ route('admin.payments.index') }}"
+            <!--<a href="{{ route('admin.payments.index') }}"
                class="nav-item-admin {{ request()->routeIs('admin.payments.*') ? 'active' : '' }}">
                 <i class="fa-solid fa-money-bill-wave"></i><span>Pagos</span>
-            </a>
+            </a>-->
 
             <p class="nav-section">Sistema</p>
 
