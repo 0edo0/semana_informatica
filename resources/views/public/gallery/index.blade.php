@@ -50,7 +50,7 @@
                         @foreach ($groupedGallery as $day)
                             <button type="button" class="chip" data-filter="day" data-value="{{ $day['day_number'] }}">
                                 Día {{ $day['day_number'] }}
-                                <small>{{ $day['short_date'] }}</small>
+                                <small>{{ Str::after($day['date_formatted'], ', ') }}</small>
                             </button>
                         @endforeach
                     </div>
@@ -83,7 +83,7 @@
                         <span class="day-number">Día {{ $day['day_number'] }}</span>
                     </div>
                     <div class="day-info">
-                        <h2 class="day-title m-0">{{ $day['date_formatted'] }}</h2>
+                        <h2 class="day-title m-0">{{ Str::ucfirst($day['date_formatted']) }}</h2>
                         <span class="day-count small">
                             <i class="fa-solid fa-camera me-1"></i>
                             <span class="js-count">{{ $day['images']->count() }} {{ $day['images']->count() === 1 ? 'fotografía' : 'fotografías' }}</span>
@@ -96,7 +96,7 @@
                     @foreach ($day['images'] as $image)
                         <button type="button" class="gallery-item"
                                 data-day="{{ $day['day_number'] }}"
-                                data-day-label="Día {{ $day['day_number'] }} · {{ $day['date_formatted'] }}"
+                                data-day-label="Día {{ $day['day_number'] }} · {{ Str::ucfirst($day['date_formatted']) }}"
                                 data-act="{{ Str::slug($image->activity->title ?? '') }}"
                                 data-activity="{{ $image->activity->title ?? '' }}"
                                 data-img="{{ $image->image_url }}"
@@ -214,7 +214,7 @@
     .day-header { background: rgba(18, 11, 30, .55); padding: 1rem 1.5rem; border-radius: 16px; border: 1px solid var(--df-border); backdrop-filter: blur(10px); }
     .day-badge { background: linear-gradient(135deg, var(--df-purple-600), #6b21a8); padding: .5rem 1rem; border-radius: 12px; border: 1px solid rgba(192, 132, 252, .5); box-shadow: 0 0 15px rgba(147, 51, 234, .4); white-space: nowrap; }
     .day-number { font-family: 'Outfit', sans-serif; font-weight: 800; color: #fff; text-transform: uppercase; letter-spacing: 1px; font-size: 1rem; }
-    .day-title { font-family: 'Outfit', sans-serif; font-weight: 700; color: #fff; font-size: 1.4rem; text-transform: capitalize; }
+    .day-title { font-family: 'Outfit', sans-serif; font-weight: 700; color: #fff; font-size: 1.4rem; }
     .day-count { color: var(--df-muted); }
 
     /* ---------- Grilla tipo tetris ----------
@@ -291,7 +291,7 @@
         background: linear-gradient(to top, rgba(5, 2, 8, .9), rgba(5, 2, 8, 0));
     }
     .lb-title { font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 1.05rem; }
-    .lb-caption small { color: var(--df-violet); text-transform: capitalize; }
+    .lb-caption small { color: var(--df-violet); }
     @media (max-width: 575.98px) {
         .lb-btn { width: 2.4rem; height: 2.4rem; }
         .lb-nav { opacity: .85; }
